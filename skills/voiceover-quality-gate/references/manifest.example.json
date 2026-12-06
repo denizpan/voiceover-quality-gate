@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "base_dir": ".",
+  "aliases": {
+    "harbor": "harbour",
+    "key": "quay"
+  },
+  "ignore_words": [],
+  "clips": [
+    {
+      "file": "audio/intro.mp3",
+      "text": "The little boat left the harbour at dawn, and nobody on the quay saw it go. By noon it had reached the lighthouse."
+    },
+    {
+      "file": "audio/count.mp3",
+      "text": "We counted four thousand eight hundred seventy birds on the island that morning."
+    },
+    {
+      "file": "audio/map.mp3",
+      "text": "[cheerfully] Fold the yellow map and follow me.",
+      "screen_text": "Fold the yellow map"
+    },
+    {
+      "file": "audio/tr/ornek.mp3",
+      "language": "tr",
+      "text": "Çayı demleyip balkona çıkalım.",
+      "mode": "clip"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "voiceover-quality-gate",
+  "owner": {
+    "name": "Deniz Arsan"
+  },
+  "metadata": {
+    "description": "Check generated narration before it is published: a text check before generation, cut-off tails, a listening check that transcribes each clip and compares the words in order, loudness and peaks, and a self-test. With production lessons on wrong-language readings, cut tails and unreliable transcripts.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "voiceover-quality-gate",
+      "source": "./",
+      "description": "Check generated narration before it is published: a text check before generation, cut-off tails, a listening check that transcribes each clip and compares the words in order, loudness and peaks, and a self-test. With production lessons on wrong-language readings, cut tails and unreliable transcripts.",
+      "version": "0.1.0"
+    }
+  ]
+}
