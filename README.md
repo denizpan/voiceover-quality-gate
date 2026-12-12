@@ -105,6 +105,9 @@ Tested in December 2026 on Windows 10 with Python 3.14 and ffmpeg 8.1:
   faster-whisper (model `small`) on the same machine: clean clips passed; a clip cut at full level, a clip with a passage removed and a clip with one wrong word in its text each failed
   at the right step.
 - Turkish text handling, by unit tests only: dotted and dotless i, circumflex letters, numbers in words.
+- The plugin installed from GitHub into an empty Claude Code configuration folder: the installed
+  files were the audited ones, and `gate.py --self-test` passed from the installed copy, with
+  ffmpeg available.
 
 Not tested:
 
@@ -139,6 +142,7 @@ authors of faster-whisper and ffmpeg.
 - [translation-bible](https://github.com/denizpan/translation-bible): professional translation and natural writing standards
 - [turkce-dil-uzmanlari](https://github.com/denizpan/turkce-dil-uzmanlari): Turkish and English language experts with a live Turkish dictionary checker
 - [chatgpt-claude-bridge](https://github.com/denizpan/chatgpt-claude-bridge): a local mailbox that lets Claude Code and Codex leave each other messages
+- [public-release-audit](https://github.com/denizpan/public-release-audit): audits a private skill, plugin or repository before it is published
 
 ## Licence
 
