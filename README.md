@@ -143,6 +143,8 @@ authors of faster-whisper and ffmpeg.
 - [turkce-dil-uzmanlari](https://github.com/denizpan/turkce-dil-uzmanlari): Turkish and English language experts with a live Turkish dictionary checker
 - [chatgpt-claude-bridge](https://github.com/denizpan/chatgpt-claude-bridge): a local mailbox that lets Claude Code and Codex leave each other messages
 - [public-release-audit](https://github.com/denizpan/public-release-audit): audits a private skill, plugin or repository before it is published
+- [picture-book-kit](https://github.com/denizpan/picture-book-kit): writes the text of a children's picture book and builds a fixed-layout EPUB 3 from finished page images
+- [kids-content-review-board](https://github.com/denizpan/kids-content-review-board): AI readers for children's stories and texts, and a safety and privacy check for the pages and apps that carry them
 
 ## Licence
 
